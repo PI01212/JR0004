@@ -1,0 +1,8 @@
+# Spring配置文件（包含敏感信息）
+src/main/resources/application.properties
+src/main/resources/application.yml
+# 其他敏感文件（如本地配置、日志、编译文件等）
+*.log
+target/
+.idea/
+*.iml
